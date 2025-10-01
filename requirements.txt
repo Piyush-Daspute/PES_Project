@@ -1,0 +1,9 @@
+# federated_demo/
+# │
+# ├── server.py        # Federated server
+# ├── client.py        # Federated client
+# ├── model.py         # Shared model definition
+# └── requirements.txt
+
+
+# pip install flask tensorflow requests numpy
